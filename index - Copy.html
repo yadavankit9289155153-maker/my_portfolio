@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankit Yadav | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Ankit<span>.dev</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="mobile-menu">☰</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="greeting">Hi, my name is</p>
+      <h1>Ankit Yadav</h1>
+      <h2>I am a <span class="typing-text"></span></h2>
+      <p class="bio">
+        Final-year BCA student passionate about building clean, responsive web applications and exploring Machine Learning & Data Science.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="portfolio.jpg" alt="Ankit Yadav"/>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-container">
+      <div class="about-text">
+        <p>
+          Hello! I am Ankit Yadav, a Computer Applications undergrad from Jharkhand. I love turning ideas into real-world websites and software using modern web technologies and programming languages.
+        </p>
+        <p>
+          Currently, I am sharpening my skills in full-stack web development, Data Structures & Algorithms, and foundational Machine Learning while looking for entry-level software developer roles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card">HTML5 & CSS3</div>
+      <div class="skill-card">JavaScript (ES6+)</div>
+      <div class="skill-card">React.js</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">C++ & Java</div>
+      <div class="skill-card">Git & GitHub</div>
+      <div class="skill-card">SQL / Databases</div>
+      <div class="skill-card">Machine Learning Basics</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <h3>Social Media Communities Hub</h3>
+        <p>A responsive front-end web platform to discover and join curated communities across WhatsApp, Telegram, and Instagram.</p>
+        <div class="tech-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>GitHub Pages</span>
+        </div>
+        <div class="project-links">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="#" target="_blank">GitHub Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Women Safety Web Portal</h3>
+        <p>An academic theme project designed to provide quick emergency resources, safety guidelines, and awareness tools.</p>
+        <div class="tech-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="#" target="_blank">GitHub Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A modern dark-theme developer portfolio built from scratch with smooth animations and mobile-first responsive layout.</p>
+        <div class="tech-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JS</span>
+        </div>
+        <div class="project-links">
+          <a href="#" target="_blank">Live Demo</a>
+          <a href="#" target="_blank">GitHub Code</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="contact-box">
+      
+      <!-- Left Side: Details -->
+      <div class="contact-info">
+        <p class="contact-tag">CONTACT ME</p>
+        <h2>Drop me a <span>message.</span></h2>
+        <p class="contact-sub">Have a project, internship opportunity or collaboration idea? I'd be happy to connect.</p>
+        <div class="contact-direct">
+          <p><strong>Email: </strong>  yadavankit9289155153@gmail.com</p><br>
+          <p><strong>GitHub: </strong>  github.com/yadavankit9289155153-maker</p><br>
+          <p><strong>LinkedIn: </strong>  linkedin.com/in/ankit-yadav-76973636b</p>
+        </div>
+      </div>
+
+      <!-- Right Side: Working Form -->
+      <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+        <!-- Yahan apni Web3Forms wali Access Key dalein -->
+        <input type="hidden" name="access_key" value="bc67d81f-3614-43a9-9472-3b19e5fd66f2">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Designed & Built by Ankit Yadav © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
